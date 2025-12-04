@@ -5,43 +5,43 @@ club_data = { # dictionary with the information about all clubs | each key is a 
     "Social Science Club": {
         "Description": "Discuss, debate, and explore the most pressing social issues prevalent today.",
         "Meeting Time": "Every Tuesday and Thursday, 3:00 - 4:00 PM",
-        "Location": "Room 408",
-        "Advisor": "Sir Lim",
-        "Members": "27"
+        "Location": "Room 409",
+        "Advisor": "Mr. Roberto Lim",
+        "Members": "21"
     },
     "Communication Arts Club": {
         "Description": "Document school events and show off your school pride!",
         "Meeting Time": "Every Wednesday and Friday, 3:00 - 4:00 PM",
         "Location": "Room 409",
-        "Advisor": "Ma'am Fernandez",
-        "Members": "18"
+        "Advisor": "Ms. Yannis Fernandez",
+        "Members": "23"
     },
     "Science Club": {
         "Description": "Explore what makes our very own world through scientific understanding.",
         "Meeting Time": "Every Tuesday and Friday, 3:00 PM - 5:00 PM; 2:00 PM - 3;00 PM",
         "Location": "Room 308",
-        "Advisor": "Ma'am Mendaro",
-        "Members": "12"
+        "Advisor": "Ms. Jameelyn Maramag",
+        "Members": "18"
     },
     "Marching Band": {
         "Description": "Show off your musical talents alongside the OBMC Marching Band!",
         "Meeting Time": "Every Monday to Wednesday, 3:00 PM - 4:30 PM",
         "Location": "Band Room",
-        "Advisor": "Sir Alumno",
-        "Members": "22"
+        "Advisor": "Mr. Emilio Alumno",
+        "Members": "42"
     },
     "Glee Club": {
         "Description": "Learn to perform and sing along with the OBMC Glee Club! No experience needed.",
         "Meeting Time": "Every Monday and Friday, 3:00 PM - 4:30 PM",
         "Location": "High School Music Room",
-        "Advisor": "Sir Martin",
-        "Members": "25"
+        "Advisor": "Mr. Denver Martin",
+        "Members": "28"
     },
     "COCC": {
         "Description": "Cadet Officers Candidate Course; trains students in discipline, leadership, and military drills.",
         "Meeting Time": "Every Wednesday, 2:30 PM - 4:30 PM",
         "Location": "Quadrangle, 4th Floor, or Teatro Preciosa",
-        "Advisor": "Ma'am David",
+        "Advisor": "SSgt Jemima David, PA (Res)",
         "Members": "24"
     }
 }
